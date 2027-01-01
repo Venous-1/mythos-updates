@@ -1,8 +1,8 @@
 {
-  "version": "0.4.12",
-  "url": "https://github.com/Venous-1/mythos-app/releases/download/v0.4.12/mythos-0.4.12-setup.exe",
+  "version": "0.4.13",
+  "url": "https://github.com/Venous-1/mythos-app/releases/download/v0.4.13/mythos-0.4.13-setup.exe",
   "notes": {
-    "en": "Movies play from the first start. Mythos is lighter and closes fully. The quality fits your screen. You choose where films are saved, and a series you already have plays from its folder.",
-    "ar": "الأفلام تشتغل من أول مرة. البرنامج أخف ويُغلق بالكامل. الجودة تناسب شاشتك. تختار أين تُحفظ الأفلام، والمسلسل الموجود عندك يشتغل من مجلده."
+    "en": "A bug button that shows me what went wrong. All mod managers in one Mods tab. Play same-screen games with a friend by link. Faster downloads, daily music mixes, and words that light up as they are sung.",
+    "ar": "زر للإبلاغ عن أي مشكلة بصورة أو بآخر عشر ثوانٍ. كل برامج المودات في تبويب واحد. العب ألعاب الشاشة الواحدة مع صديقك برابط. تنزيل أسرع، وقوائم موسيقى يومية، وكلمات تضيء مع الغناء."
   }
 }
