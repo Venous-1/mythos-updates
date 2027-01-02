@@ -1,8 +1,8 @@
 {
-  "version": "0.4.15",
-  "url": "https://github.com/Venous-1/mythos-app/releases/download/v0.4.15/mythos-0.4.15-setup.exe",
+  "version": "0.4.16",
+  "url": "https://github.com/Venous-1/mythos-app/releases/download/v0.4.16/mythos-0.4.16-setup.exe",
   "notes": {
-    "en": "A tidier Library: today's tasks in the corner, shelves you can arrange, and search right above your games. The FPS number over the game no longer disappears, and screenshots are lighter on the game.",
-    "ar": "مكتبة أرتب: مهام اليوم في الزاوية، وأرفف ترتبها بنفسك، والبحث فوق ألعابك مباشرة. رقم الفريمات فوق اللعبة ما عاد يختفي، ولقطات الشاشة أخف على اللعبة."
+    "en": "Choose which drive or folder keeps the tools for words that follow the singer, and move them later. The Watch Hub picture stays clear, and scrolling stops at each row.",
+    "ar": "اختر القرص أو المجلد اللي تنحفظ فيه أدوات الكلمات التي تتبع المغني، وانقلها متى ما تبي. صورة قسم المشاهدة صارت أوضح، والنزول يوقف عند كل رف."
   }
 }
