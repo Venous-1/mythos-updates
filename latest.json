@@ -1,8 +1,8 @@
 {
-  "version": "0.4.14",
-  "url": "https://github.com/Venous-1/mythos-app/releases/download/v0.4.14/mythos-0.4.14-setup.exe",
+  "version": "0.4.15",
+  "url": "https://github.com/Venous-1/mythos-app/releases/download/v0.4.15/mythos-0.4.15-setup.exe",
   "notes": {
-    "en": "A Plan for your games: daily tasks, trophies and your own goals, also inside the game. A new look for the Watch Hub. Subtitles that line up with the voices. Covers and descriptions that stay up to date, and many fixes.",
-    "ar": "خطة لألعابك: مهام اليوم والكؤوس وأهدافك، وتظهر داخل اللعبة أيضًا. شكل جديد لمركز المشاهدة. ترجمة تنضبط على الكلام. أغلفة وأوصاف تتحدث باستمرار، وإصلاحات كثيرة."
+    "en": "A tidier Library: today's tasks in the corner, shelves you can arrange, and search right above your games. The FPS number over the game no longer disappears, and screenshots are lighter on the game.",
+    "ar": "مكتبة أرتب: مهام اليوم في الزاوية، وأرفف ترتبها بنفسك، والبحث فوق ألعابك مباشرة. رقم الفريمات فوق اللعبة ما عاد يختفي، ولقطات الشاشة أخف على اللعبة."
   }
 }
